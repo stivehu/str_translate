@@ -1,4 +1,4 @@
-# Offline SRT Translation (EN→HU) with Argos Translate
+# Offline SRT Translation  with Argos Translate
 
 ## Installation
 ```bash
@@ -9,7 +9,6 @@ pip install -r requirements.txt
 
 ## Language Package
 Obtain an EN→HU `.argosmodel` file and place it in the `models/` folder.
-If the Argos EN↔HU package is already installed system-wide, you can omit the `--models` flag.
 Download language packages from the [Argos Translate Package Index](https://www.argosopentech.com/argospm/index/).
 
 ### Available Language Pairs (from ArgosPM index)
